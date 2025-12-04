@@ -43,3 +43,11 @@ This project is an interactive console-based C program designed for beginners wh
 ### **Step 1: Clone this repository**
 ```bash
 git clone https://github.com/your-username/Interactive-C-Learning.git
+# ⭐ Interactive C Learning Program
+
+An interactive command-line based C learning tool that provides **notes + quiz** for 8 beginner-friendly topics.  
+It includes animations like **typing effect** and a **loading bar** to make learning fun and engaging!
+
+---./learn
+
+
